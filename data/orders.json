@@ -1,0 +1,1352 @@
+[
+  {
+    "order_id": "ORD-1000",
+    "amount": 17380.0,
+    "currency": "CLP",
+    "created_at": "2024-01-17T06:12:17",
+    "customer_id": "CUST-3286",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1001",
+    "amount": 446629.0,
+    "currency": "CLP",
+    "created_at": "2024-01-15T22:36:20",
+    "customer_id": "CUST-1520",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1002",
+    "amount": 1020.6,
+    "currency": "BRL",
+    "created_at": "2024-01-15T12:27:28",
+    "customer_id": "CUST-9928",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1003",
+    "amount": 570.82,
+    "currency": "BRL",
+    "created_at": "2024-01-21T10:02:32",
+    "customer_id": "CUST-7924",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1004",
+    "amount": 1915.28,
+    "currency": "BRL",
+    "created_at": "2024-01-17T16:32:52",
+    "customer_id": "CUST-7224",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1005",
+    "amount": 303844.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T23:35:51",
+    "customer_id": "CUST-9785",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1006",
+    "amount": 36.13,
+    "currency": "USD",
+    "created_at": "2024-01-17T09:15:14",
+    "customer_id": "CUST-4150",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1007",
+    "amount": 471.24,
+    "currency": "BRL",
+    "created_at": "2024-01-17T08:37:01",
+    "customer_id": "CUST-4814",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1008",
+    "amount": 917.75,
+    "currency": "BRL",
+    "created_at": "2024-01-21T04:07:49",
+    "customer_id": "CUST-7065",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1009",
+    "amount": 352401.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T02:50:09",
+    "customer_id": "CUST-3803",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1010",
+    "amount": 935.28,
+    "currency": "BRL",
+    "created_at": "2024-01-17T05:21:04",
+    "customer_id": "CUST-4598",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1011",
+    "amount": 389120.0,
+    "currency": "CLP",
+    "created_at": "2024-01-16T22:28:48",
+    "customer_id": "CUST-6168",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1012",
+    "amount": 1828.01,
+    "currency": "BRL",
+    "created_at": "2024-01-19T07:17:10",
+    "customer_id": "CUST-4483",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1013",
+    "amount": 1830.8,
+    "currency": "BRL",
+    "created_at": "2024-01-18T13:05:13",
+    "customer_id": "CUST-3287",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1014",
+    "amount": 135057.0,
+    "currency": "CLP",
+    "created_at": "2024-01-19T10:12:37",
+    "customer_id": "CUST-6930",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1015",
+    "amount": 206.26,
+    "currency": "USD",
+    "created_at": "2024-01-15T23:16:22",
+    "customer_id": "CUST-2796",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1016",
+    "amount": 1367.35,
+    "currency": "BRL",
+    "created_at": "2024-01-19T12:11:48",
+    "customer_id": "CUST-7252",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1017",
+    "amount": 517.8,
+    "currency": "BRL",
+    "created_at": "2024-01-19T04:56:31",
+    "customer_id": "CUST-2876",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1018",
+    "amount": 548.31,
+    "currency": "BRL",
+    "created_at": "2024-01-19T19:40:53",
+    "customer_id": "CUST-5808",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1019",
+    "amount": 1908.56,
+    "currency": "BRL",
+    "created_at": "2024-01-21T11:08:35",
+    "customer_id": "CUST-9201",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1020",
+    "amount": 230.69,
+    "currency": "BRL",
+    "created_at": "2024-01-19T17:03:01",
+    "customer_id": "CUST-4258",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1021",
+    "amount": 271993.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T18:48:33",
+    "customer_id": "CUST-1009",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1022",
+    "amount": 241.5,
+    "currency": "BRL",
+    "created_at": "2024-01-17T20:58:50",
+    "customer_id": "CUST-4923",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1023",
+    "amount": 379.05,
+    "currency": "USD",
+    "created_at": "2024-01-15T22:23:23",
+    "customer_id": "CUST-2133",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1024",
+    "amount": 269.01,
+    "currency": "BRL",
+    "created_at": "2024-01-19T22:50:17",
+    "customer_id": "CUST-3705",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1025",
+    "amount": 172.14,
+    "currency": "USD",
+    "created_at": "2024-01-16T19:34:55",
+    "customer_id": "CUST-4295",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1026",
+    "amount": 1349.94,
+    "currency": "BRL",
+    "created_at": "2024-01-17T22:44:04",
+    "customer_id": "CUST-8397",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1027",
+    "amount": 689.41,
+    "currency": "BRL",
+    "created_at": "2024-01-19T10:50:09",
+    "customer_id": "CUST-4608",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1028",
+    "amount": 34143.0,
+    "currency": "CLP",
+    "created_at": "2024-01-15T19:19:23",
+    "customer_id": "CUST-6413",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1029",
+    "amount": 1344.58,
+    "currency": "BRL",
+    "created_at": "2024-01-16T19:59:30",
+    "customer_id": "CUST-8744",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1030",
+    "amount": 825.98,
+    "currency": "BRL",
+    "created_at": "2024-01-15T23:50:48",
+    "customer_id": "CUST-6804",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1031",
+    "amount": 1463.57,
+    "currency": "BRL",
+    "created_at": "2024-01-20T01:07:30",
+    "customer_id": "CUST-1993",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1032",
+    "amount": 1726.11,
+    "currency": "BRL",
+    "created_at": "2024-01-17T01:46:27",
+    "customer_id": "CUST-9786",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1033",
+    "amount": 571.52,
+    "currency": "BRL",
+    "created_at": "2024-01-17T01:58:02",
+    "customer_id": "CUST-8260",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1034",
+    "amount": 43.67,
+    "currency": "USD",
+    "created_at": "2024-01-19T21:33:37",
+    "customer_id": "CUST-1241",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1035",
+    "amount": 340.23,
+    "currency": "USD",
+    "created_at": "2024-01-16T11:56:24",
+    "customer_id": "CUST-8886",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1036",
+    "amount": 136.1,
+    "currency": "BRL",
+    "created_at": "2024-01-17T23:40:02",
+    "customer_id": "CUST-5345",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1037",
+    "amount": 146198.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T05:01:38",
+    "customer_id": "CUST-8973",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1038",
+    "amount": 1938.04,
+    "currency": "BRL",
+    "created_at": "2024-01-19T09:18:08",
+    "customer_id": "CUST-1998",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1039",
+    "amount": 1176.67,
+    "currency": "BRL",
+    "created_at": "2024-01-18T20:28:43",
+    "customer_id": "CUST-3579",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1040",
+    "amount": 1705.66,
+    "currency": "BRL",
+    "created_at": "2024-01-15T19:30:41",
+    "customer_id": "CUST-4853",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1041",
+    "amount": 230.02,
+    "currency": "USD",
+    "created_at": "2024-01-19T09:15:30",
+    "customer_id": "CUST-2343",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1042",
+    "amount": 263777.0,
+    "currency": "CLP",
+    "created_at": "2024-01-21T21:01:50",
+    "customer_id": "CUST-6147",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1043",
+    "amount": 1349.95,
+    "currency": "BRL",
+    "created_at": "2024-01-17T10:23:58",
+    "customer_id": "CUST-2188",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1044",
+    "amount": 283682.0,
+    "currency": "CLP",
+    "created_at": "2024-01-16T00:47:48",
+    "customer_id": "CUST-4492",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1045",
+    "amount": 711.04,
+    "currency": "BRL",
+    "created_at": "2024-01-15T19:33:24",
+    "customer_id": "CUST-7054",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1046",
+    "amount": 1095.57,
+    "currency": "BRL",
+    "created_at": "2024-01-17T10:49:22",
+    "customer_id": "CUST-1128",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1047",
+    "amount": 466219.0,
+    "currency": "CLP",
+    "created_at": "2024-01-16T01:24:09",
+    "customer_id": "CUST-5333",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1048",
+    "amount": 1115.38,
+    "currency": "BRL",
+    "created_at": "2024-01-17T05:45:16",
+    "customer_id": "CUST-6617",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1049",
+    "amount": 135672.0,
+    "currency": "CLP",
+    "created_at": "2024-01-18T18:04:24",
+    "customer_id": "CUST-2512",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1050",
+    "amount": 26823.0,
+    "currency": "CLP",
+    "created_at": "2024-01-17T16:02:14",
+    "customer_id": "CUST-5291",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1051",
+    "amount": 1417.22,
+    "currency": "BRL",
+    "created_at": "2024-01-19T06:13:56",
+    "customer_id": "CUST-2232",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1052",
+    "amount": 78782.0,
+    "currency": "CLP",
+    "created_at": "2024-01-15T14:03:09",
+    "customer_id": "CUST-3426",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1053",
+    "amount": 742.01,
+    "currency": "BRL",
+    "created_at": "2024-01-21T20:45:31",
+    "customer_id": "CUST-6862",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1054",
+    "amount": 223.53,
+    "currency": "BRL",
+    "created_at": "2024-01-20T19:03:34",
+    "customer_id": "CUST-3532",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1055",
+    "amount": 341.75,
+    "currency": "BRL",
+    "created_at": "2024-01-20T22:22:51",
+    "customer_id": "CUST-7755",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1056",
+    "amount": 169432.0,
+    "currency": "CLP",
+    "created_at": "2024-01-21T20:22:37",
+    "customer_id": "CUST-5371",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1057",
+    "amount": 194358.0,
+    "currency": "CLP",
+    "created_at": "2024-01-15T14:30:20",
+    "customer_id": "CUST-4644",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1058",
+    "amount": 143.12,
+    "currency": "USD",
+    "created_at": "2024-01-21T01:51:00",
+    "customer_id": "CUST-4652",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1059",
+    "amount": 669.96,
+    "currency": "BRL",
+    "created_at": "2024-01-21T09:12:40",
+    "customer_id": "CUST-6753",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1060",
+    "amount": 1962.68,
+    "currency": "BRL",
+    "created_at": "2024-01-19T02:05:03",
+    "customer_id": "CUST-2889",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1061",
+    "amount": 1169.57,
+    "currency": "BRL",
+    "created_at": "2024-01-22T05:14:11",
+    "customer_id": "CUST-2776",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1062",
+    "amount": 1577.13,
+    "currency": "BRL",
+    "created_at": "2024-01-18T09:18:51",
+    "customer_id": "CUST-2894",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1063",
+    "amount": 131088.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T07:04:33",
+    "customer_id": "CUST-9518",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1064",
+    "amount": 1444.47,
+    "currency": "BRL",
+    "created_at": "2024-01-20T12:38:51",
+    "customer_id": "CUST-6967",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1065",
+    "amount": 368.7,
+    "currency": "USD",
+    "created_at": "2024-01-19T16:41:24",
+    "customer_id": "CUST-5920",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1066",
+    "amount": 166461.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T05:07:51",
+    "customer_id": "CUST-3085",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1067",
+    "amount": 192677.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T13:41:11",
+    "customer_id": "CUST-5930",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1068",
+    "amount": 155418.0,
+    "currency": "CLP",
+    "created_at": "2024-01-16T19:18:38",
+    "customer_id": "CUST-8618",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1069",
+    "amount": 258031.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T21:20:51",
+    "customer_id": "CUST-2389",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1070",
+    "amount": 311534.0,
+    "currency": "CLP",
+    "created_at": "2024-01-15T23:41:20",
+    "customer_id": "CUST-6085",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1071",
+    "amount": 68.36,
+    "currency": "BRL",
+    "created_at": "2024-01-17T01:08:00",
+    "customer_id": "CUST-2193",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1072",
+    "amount": 232.39,
+    "currency": "USD",
+    "created_at": "2024-01-20T08:40:55",
+    "customer_id": "CUST-9099",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1073",
+    "amount": 1381.49,
+    "currency": "BRL",
+    "created_at": "2024-01-21T13:58:00",
+    "customer_id": "CUST-7965",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1074",
+    "amount": 349476.0,
+    "currency": "CLP",
+    "created_at": "2024-01-18T14:02:39",
+    "customer_id": "CUST-5082",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1075",
+    "amount": 284.01,
+    "currency": "BRL",
+    "created_at": "2024-01-18T14:03:36",
+    "customer_id": "CUST-6198",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1076",
+    "amount": 247.0,
+    "currency": "USD",
+    "created_at": "2024-01-20T08:50:16",
+    "customer_id": "CUST-7991",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1077",
+    "amount": 1796.47,
+    "currency": "BRL",
+    "created_at": "2024-01-20T12:56:02",
+    "customer_id": "CUST-8373",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1078",
+    "amount": 1282.57,
+    "currency": "BRL",
+    "created_at": "2024-01-20T16:39:24",
+    "customer_id": "CUST-8939",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1079",
+    "amount": 173.42,
+    "currency": "BRL",
+    "created_at": "2024-01-17T08:00:08",
+    "customer_id": "CUST-6502",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1080",
+    "amount": 293.98,
+    "currency": "BRL",
+    "created_at": "2024-01-16T22:51:06",
+    "customer_id": "CUST-4505",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1081",
+    "amount": 1094.37,
+    "currency": "BRL",
+    "created_at": "2024-01-18T05:51:00",
+    "customer_id": "CUST-7883",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1082",
+    "amount": 473301.0,
+    "currency": "CLP",
+    "created_at": "2024-01-15T11:16:52",
+    "customer_id": "CUST-8814",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1083",
+    "amount": 1511.88,
+    "currency": "BRL",
+    "created_at": "2024-01-21T07:22:45",
+    "customer_id": "CUST-9818",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1084",
+    "amount": 1214.44,
+    "currency": "BRL",
+    "created_at": "2024-01-16T21:03:01",
+    "customer_id": "CUST-5471",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1085",
+    "amount": 685.54,
+    "currency": "BRL",
+    "created_at": "2024-01-20T02:05:45",
+    "customer_id": "CUST-3704",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1086",
+    "amount": 392.39,
+    "currency": "USD",
+    "created_at": "2024-01-19T01:43:57",
+    "customer_id": "CUST-1444",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1087",
+    "amount": 1736.37,
+    "currency": "BRL",
+    "created_at": "2024-01-16T14:31:49",
+    "customer_id": "CUST-7211",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1088",
+    "amount": 688.25,
+    "currency": "BRL",
+    "created_at": "2024-01-21T11:46:46",
+    "customer_id": "CUST-7906",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1089",
+    "amount": 58.38,
+    "currency": "BRL",
+    "created_at": "2024-01-19T02:37:20",
+    "customer_id": "CUST-4673",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1090",
+    "amount": 327619.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T14:42:40",
+    "customer_id": "CUST-4266",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1091",
+    "amount": 123080.0,
+    "currency": "CLP",
+    "created_at": "2024-01-18T15:33:29",
+    "customer_id": "CUST-4571",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1092",
+    "amount": 750.41,
+    "currency": "BRL",
+    "created_at": "2024-01-19T13:47:23",
+    "customer_id": "CUST-3683",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1093",
+    "amount": 70.84,
+    "currency": "BRL",
+    "created_at": "2024-01-17T12:24:31",
+    "customer_id": "CUST-7498",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1094",
+    "amount": 1192.35,
+    "currency": "BRL",
+    "created_at": "2024-01-21T03:32:09",
+    "customer_id": "CUST-2669",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1095",
+    "amount": 1374.83,
+    "currency": "BRL",
+    "created_at": "2024-01-20T23:19:43",
+    "customer_id": "CUST-6688",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1096",
+    "amount": 39134.0,
+    "currency": "CLP",
+    "created_at": "2024-01-19T20:47:14",
+    "customer_id": "CUST-7882",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1097",
+    "amount": 1922.36,
+    "currency": "BRL",
+    "created_at": "2024-01-19T18:46:41",
+    "customer_id": "CUST-3506",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1098",
+    "amount": 482909.0,
+    "currency": "CLP",
+    "created_at": "2024-01-17T05:22:25",
+    "customer_id": "CUST-8921",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1099",
+    "amount": 298275.0,
+    "currency": "CLP",
+    "created_at": "2024-01-17T14:08:49",
+    "customer_id": "CUST-2419",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1100",
+    "amount": 1505.94,
+    "currency": "BRL",
+    "created_at": "2024-01-19T07:44:05",
+    "customer_id": "CUST-6511",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1101",
+    "amount": 440.0,
+    "currency": "BRL",
+    "created_at": "2024-01-20T22:02:09",
+    "customer_id": "CUST-5581",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1102",
+    "amount": 40.1,
+    "currency": "BRL",
+    "created_at": "2024-01-21T23:16:28",
+    "customer_id": "CUST-4954",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1103",
+    "amount": 346852.0,
+    "currency": "CLP",
+    "created_at": "2024-01-19T20:30:42",
+    "customer_id": "CUST-8342",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1104",
+    "amount": 1389.74,
+    "currency": "BRL",
+    "created_at": "2024-01-17T11:26:33",
+    "customer_id": "CUST-8753",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1105",
+    "amount": 222.4,
+    "currency": "USD",
+    "created_at": "2024-01-17T19:06:15",
+    "customer_id": "CUST-5438",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1106",
+    "amount": 161196.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T12:48:14",
+    "customer_id": "CUST-4138",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1107",
+    "amount": 488420.0,
+    "currency": "CLP",
+    "created_at": "2024-01-19T00:08:20",
+    "customer_id": "CUST-2647",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1108",
+    "amount": 618.49,
+    "currency": "BRL",
+    "created_at": "2024-01-20T06:56:49",
+    "customer_id": "CUST-5494",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1109",
+    "amount": 1889.3,
+    "currency": "BRL",
+    "created_at": "2024-01-19T19:09:43",
+    "customer_id": "CUST-2680",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1110",
+    "amount": 892.13,
+    "currency": "BRL",
+    "created_at": "2024-01-16T14:58:23",
+    "customer_id": "CUST-5136",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1111",
+    "amount": 203350.0,
+    "currency": "CLP",
+    "created_at": "2024-01-15T20:26:44",
+    "customer_id": "CUST-3485",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1112",
+    "amount": 1987.96,
+    "currency": "BRL",
+    "created_at": "2024-01-16T03:53:59",
+    "customer_id": "CUST-4697",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1113",
+    "amount": 122.45,
+    "currency": "USD",
+    "created_at": "2024-01-19T10:52:20",
+    "customer_id": "CUST-6003",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1114",
+    "amount": 44.2,
+    "currency": "USD",
+    "created_at": "2024-01-20T16:08:23",
+    "customer_id": "CUST-5335",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1115",
+    "amount": 168.63,
+    "currency": "BRL",
+    "created_at": "2024-01-15T08:26:58",
+    "customer_id": "CUST-8699",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1116",
+    "amount": 352979.0,
+    "currency": "CLP",
+    "created_at": "2024-01-18T12:16:38",
+    "customer_id": "CUST-5334",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1117",
+    "amount": 467166.0,
+    "currency": "CLP",
+    "created_at": "2024-01-18T07:25:24",
+    "customer_id": "CUST-3441",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1118",
+    "amount": 348.53,
+    "currency": "BRL",
+    "created_at": "2024-01-17T11:40:43",
+    "customer_id": "CUST-8195",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1119",
+    "amount": 471625.0,
+    "currency": "CLP",
+    "created_at": "2024-01-18T20:04:45",
+    "customer_id": "CUST-8172",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1200",
+    "amount": 150.0,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-6280",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1201",
+    "amount": 150.01,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-5102",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1202",
+    "amount": 150.02,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-1423",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1203",
+    "amount": 150.03,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-2496",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1204",
+    "amount": 150.04,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-4750",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1205",
+    "amount": 150.05,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-1339",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1206",
+    "amount": 150.06,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-5415",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1207",
+    "amount": 150.07,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-1659",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1208",
+    "amount": 150.08,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-3870",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1209",
+    "amount": 150.09,
+    "currency": "BRL",
+    "created_at": "2024-01-16T02:38:26",
+    "customer_id": "CUST-8708",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1300",
+    "amount": 292062.0,
+    "currency": "CLP",
+    "created_at": "2024-01-19T22:52:12",
+    "customer_id": "CUST-3434",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1301",
+    "amount": 979.0,
+    "currency": "BRL",
+    "created_at": "2024-01-17T15:50:59",
+    "customer_id": "CUST-9903",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1302",
+    "amount": 1867.05,
+    "currency": "BRL",
+    "created_at": "2024-01-21T10:05:35",
+    "customer_id": "CUST-4912",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1303",
+    "amount": 120613.0,
+    "currency": "CLP",
+    "created_at": "2024-01-20T18:17:29",
+    "customer_id": "CUST-1715",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1304",
+    "amount": 956.49,
+    "currency": "BRL",
+    "created_at": "2024-01-21T17:27:22",
+    "customer_id": "CUST-7246",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1305",
+    "amount": 1334.1,
+    "currency": "BRL",
+    "created_at": "2024-01-21T01:53:08",
+    "customer_id": "CUST-3492",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1306",
+    "amount": 93.3,
+    "currency": "BRL",
+    "created_at": "2024-01-18T20:23:05",
+    "customer_id": "CUST-6439",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1307",
+    "amount": 350.31,
+    "currency": "USD",
+    "created_at": "2024-01-18T09:58:17",
+    "customer_id": "CUST-9617",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1308",
+    "amount": 11.06,
+    "currency": "USD",
+    "created_at": "2024-01-16T08:13:05",
+    "customer_id": "CUST-3529",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1309",
+    "amount": 1567.42,
+    "currency": "BRL",
+    "created_at": "2024-01-17T04:31:25",
+    "customer_id": "CUST-7512",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1400",
+    "amount": 133.47,
+    "currency": "USD",
+    "created_at": "2024-01-21T07:11:36",
+    "customer_id": "CUST-9742",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1401",
+    "amount": 70.17,
+    "currency": "USD",
+    "created_at": "2024-01-20T15:34:46",
+    "customer_id": "CUST-9864",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1402",
+    "amount": 23.0,
+    "currency": "USD",
+    "created_at": "2024-01-21T18:42:57",
+    "customer_id": "CUST-4727",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1403",
+    "amount": 92.45,
+    "currency": "USD",
+    "created_at": "2024-01-19T18:28:10",
+    "customer_id": "CUST-2646",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1404",
+    "amount": 141.86,
+    "currency": "USD",
+    "created_at": "2024-01-15T15:43:35",
+    "customer_id": "CUST-1919",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1405",
+    "amount": 81.22,
+    "currency": "USD",
+    "created_at": "2024-01-19T01:14:09",
+    "customer_id": "CUST-3950",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1406",
+    "amount": 25.0,
+    "currency": "USD",
+    "created_at": "2024-01-19T16:06:40",
+    "customer_id": "CUST-4945",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1407",
+    "amount": 120.8,
+    "currency": "USD",
+    "created_at": "2024-01-19T19:10:04",
+    "customer_id": "CUST-8529",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1408",
+    "amount": 11.79,
+    "currency": "USD",
+    "created_at": "2024-01-21T15:24:11",
+    "customer_id": "CUST-9955",
+    "reference": null,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1409",
+    "amount": 93.93,
+    "currency": "USD",
+    "created_at": "2024-01-19T10:42:43",
+    "customer_id": "CUST-7951",
+    "reference": null,
+    "status": "pending"
+  }
+]

@@ -1,0 +1,1352 @@
+[
+  {
+    "payment_id": "PAY-2000",
+    "amount": 17380.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-17T06:57:47",
+    "processor": "DebitCard",
+    "reference": "ORD-1000",
+    "customer_id": "CUST-3286"
+  },
+  {
+    "payment_id": "PAY-2001",
+    "amount": 446629.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-15T23:12:35",
+    "processor": "TED",
+    "reference": "ORD-1001",
+    "customer_id": "CUST-1520"
+  },
+  {
+    "payment_id": "PAY-2002",
+    "amount": 1020.6,
+    "currency": "BRL",
+    "paid_at": "2024-01-15T12:55:32",
+    "processor": "DebitCard",
+    "reference": "ORD-1002",
+    "customer_id": "CUST-9928"
+  },
+  {
+    "payment_id": "PAY-2003",
+    "amount": 570.82,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T10:36:27",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1003",
+    "customer_id": "CUST-7924"
+  },
+  {
+    "payment_id": "PAY-2004",
+    "amount": 1915.28,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T16:46:05",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1004",
+    "customer_id": "CUST-7224"
+  },
+  {
+    "payment_id": "PAY-2005",
+    "amount": 303844.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-21T11:20:42",
+    "processor": "DOC",
+    "reference": "ORD-1005",
+    "customer_id": "CUST-9785"
+  },
+  {
+    "payment_id": "PAY-2006",
+    "amount": 36.13,
+    "currency": "USD",
+    "paid_at": "2024-01-19T19:04:24",
+    "processor": "Boleto",
+    "reference": "ORD-1006",
+    "customer_id": "CUST-4150"
+  },
+  {
+    "payment_id": "PAY-2007",
+    "amount": 471.24,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T09:55:40",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1007",
+    "customer_id": "CUST-4814"
+  },
+  {
+    "payment_id": "PAY-2008",
+    "amount": 917.75,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T04:43:00",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1008",
+    "customer_id": "CUST-7065"
+  },
+  {
+    "payment_id": "PAY-2009",
+    "amount": 352401.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T03:40:33",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1009",
+    "customer_id": "CUST-3803"
+  },
+  {
+    "payment_id": "PAY-2010",
+    "amount": 935.28,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T14:31:40",
+    "processor": "OXXO",
+    "reference": "ORD-1010",
+    "customer_id": "CUST-4598"
+  },
+  {
+    "payment_id": "PAY-2011",
+    "amount": 389120.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-16T22:29:39",
+    "processor": "PIX",
+    "reference": "ORD-1011",
+    "customer_id": "CUST-6168"
+  },
+  {
+    "payment_id": "PAY-2012",
+    "amount": 1828.01,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T14:44:49",
+    "processor": "Boleto",
+    "reference": "ORD-1012",
+    "customer_id": "CUST-4483"
+  },
+  {
+    "payment_id": "PAY-2013",
+    "amount": 1830.8,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T00:55:30",
+    "processor": "BankTransfer",
+    "reference": "ORD-1013",
+    "customer_id": "CUST-3287"
+  },
+  {
+    "payment_id": "PAY-2014",
+    "amount": 135057.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-19T11:28:40",
+    "processor": "TED",
+    "reference": "ORD-1014",
+    "customer_id": "CUST-6930"
+  },
+  {
+    "payment_id": "PAY-2015",
+    "amount": 206.26,
+    "currency": "USD",
+    "paid_at": "2024-01-15T23:16:45",
+    "processor": "PIX",
+    "reference": "ORD-1015",
+    "customer_id": "CUST-2796"
+  },
+  {
+    "payment_id": "PAY-2016",
+    "amount": 1367.35,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T14:46:56",
+    "processor": "TED",
+    "reference": "ORD-1016",
+    "customer_id": "CUST-7252"
+  },
+  {
+    "payment_id": "PAY-2017",
+    "amount": 517.8,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T04:57:54",
+    "processor": "PIX",
+    "reference": "ORD-1017",
+    "customer_id": "CUST-2876"
+  },
+  {
+    "payment_id": "PAY-2018",
+    "amount": 548.31,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T20:22:50",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1018",
+    "customer_id": "CUST-5808"
+  },
+  {
+    "payment_id": "PAY-2019",
+    "amount": 1908.56,
+    "currency": "BRL",
+    "paid_at": "2024-01-23T23:43:02",
+    "processor": "BankTransfer",
+    "reference": "ORD-1019",
+    "customer_id": "CUST-9201"
+  },
+  {
+    "payment_id": "PAY-2020",
+    "amount": 230.69,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T01:14:01",
+    "processor": "OXXO",
+    "reference": "ORD-1020",
+    "customer_id": "CUST-4258"
+  },
+  {
+    "payment_id": "PAY-2021",
+    "amount": 271993.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-21T23:57:34",
+    "processor": "OXXO",
+    "reference": "ORD-1021",
+    "customer_id": "CUST-1009"
+  },
+  {
+    "payment_id": "PAY-2022",
+    "amount": 241.5,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T23:45:39",
+    "processor": "BankTransfer",
+    "reference": "ORD-1022",
+    "customer_id": "CUST-4923"
+  },
+  {
+    "payment_id": "PAY-2023",
+    "amount": 379.05,
+    "currency": "USD",
+    "paid_at": "2024-01-16T22:04:53",
+    "processor": "DOC",
+    "reference": "ORD-1023",
+    "customer_id": "CUST-2133"
+  },
+  {
+    "payment_id": "PAY-2024",
+    "amount": 269.01,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T12:17:44",
+    "processor": "OXXO",
+    "reference": "ORD-1024",
+    "customer_id": "CUST-3705"
+  },
+  {
+    "payment_id": "PAY-2025",
+    "amount": 172.14,
+    "currency": "USD",
+    "paid_at": "2024-01-18T06:05:25",
+    "processor": "OXXO",
+    "reference": "ORD-1025",
+    "customer_id": "CUST-4295"
+  },
+  {
+    "payment_id": "PAY-2026",
+    "amount": 1349.94,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T05:25:17",
+    "processor": "OXXO",
+    "reference": "ORD-1026",
+    "customer_id": "CUST-8397"
+  },
+  {
+    "payment_id": "PAY-2027",
+    "amount": 689.41,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T10:55:32",
+    "processor": "DebitCard",
+    "reference": "ORD-1027",
+    "customer_id": "CUST-4608"
+  },
+  {
+    "payment_id": "PAY-2028",
+    "amount": 34143.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-15T19:19:37",
+    "processor": "PIX",
+    "reference": "ORD-1028",
+    "customer_id": "CUST-6413"
+  },
+  {
+    "payment_id": "PAY-2029",
+    "amount": 1344.58,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T20:25:09",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1029",
+    "customer_id": "CUST-8744"
+  },
+  {
+    "payment_id": "PAY-2030",
+    "amount": 825.98,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T01:49:45",
+    "processor": "TED",
+    "reference": "ORD-1030",
+    "customer_id": "CUST-6804"
+  },
+  {
+    "payment_id": "PAY-2031",
+    "amount": 1463.57,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T01:46:43",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1031",
+    "customer_id": "CUST-1993"
+  },
+  {
+    "payment_id": "PAY-2032",
+    "amount": 1726.11,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T02:16:07",
+    "processor": "DebitCard",
+    "reference": "ORD-1032",
+    "customer_id": "CUST-9786"
+  },
+  {
+    "payment_id": "PAY-2033",
+    "amount": 571.52,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T03:11:42",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1033",
+    "customer_id": "CUST-8260"
+  },
+  {
+    "payment_id": "PAY-2034",
+    "amount": 43.67,
+    "currency": "USD",
+    "paid_at": "2024-01-21T20:06:11",
+    "processor": "OXXO",
+    "reference": "ORD-1034",
+    "customer_id": "CUST-1241"
+  },
+  {
+    "payment_id": "PAY-2035",
+    "amount": 340.23,
+    "currency": "USD",
+    "paid_at": "2024-01-17T00:55:56",
+    "processor": "DOC",
+    "reference": "ORD-1035",
+    "customer_id": "CUST-8886"
+  },
+  {
+    "payment_id": "PAY-2036",
+    "amount": 136.1,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T03:24:36",
+    "processor": "TED",
+    "reference": "ORD-1036",
+    "customer_id": "CUST-5345"
+  },
+  {
+    "payment_id": "PAY-2037",
+    "amount": 146198.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T13:18:09",
+    "processor": "OXXO",
+    "reference": "ORD-1037",
+    "customer_id": "CUST-8973"
+  },
+  {
+    "payment_id": "PAY-2038",
+    "amount": 1938.04,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T21:27:25",
+    "processor": "OXXO",
+    "reference": "ORD-1038",
+    "customer_id": "CUST-1998"
+  },
+  {
+    "payment_id": "PAY-2039",
+    "amount": 1176.67,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T00:09:07",
+    "processor": "OXXO",
+    "reference": "ORD-1039",
+    "customer_id": "CUST-3579"
+  },
+  {
+    "payment_id": "PAY-2040",
+    "amount": 1705.66,
+    "currency": "BRL",
+    "paid_at": "2024-01-15T20:10:00",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1040",
+    "customer_id": "CUST-4853"
+  },
+  {
+    "payment_id": "PAY-2041",
+    "amount": 230.02,
+    "currency": "USD",
+    "paid_at": "2024-01-19T09:16:23",
+    "processor": "PIX",
+    "reference": "ORD-1041",
+    "customer_id": "CUST-2343"
+  },
+  {
+    "payment_id": "PAY-2042",
+    "amount": 263777.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-21T21:19:57",
+    "processor": "DebitCard",
+    "reference": "ORD-1042",
+    "customer_id": "CUST-6147"
+  },
+  {
+    "payment_id": "PAY-2043",
+    "amount": 1349.95,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T10:50:47",
+    "processor": "Boleto",
+    "reference": "ORD-1043",
+    "customer_id": "CUST-2188"
+  },
+  {
+    "payment_id": "PAY-2044",
+    "amount": 283682.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-17T01:34:23",
+    "processor": "OXXO",
+    "reference": "ORD-1044",
+    "customer_id": "CUST-4492"
+  },
+  {
+    "payment_id": "PAY-2045",
+    "amount": 711.04,
+    "currency": "BRL",
+    "paid_at": "2024-01-15T19:54:04",
+    "processor": "DebitCard",
+    "reference": "ORD-1045",
+    "customer_id": "CUST-7054"
+  },
+  {
+    "payment_id": "PAY-2046",
+    "amount": 1095.57,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T19:12:44",
+    "processor": "OXXO",
+    "reference": "ORD-1046",
+    "customer_id": "CUST-1128"
+  },
+  {
+    "payment_id": "PAY-2047",
+    "amount": 466219.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-16T01:38:57",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1047",
+    "customer_id": "CUST-5333"
+  },
+  {
+    "payment_id": "PAY-2048",
+    "amount": 1115.38,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T06:01:27",
+    "processor": "DebitCard",
+    "reference": "ORD-1048",
+    "customer_id": "CUST-6617"
+  },
+  {
+    "payment_id": "PAY-2049",
+    "amount": 135672.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-18T18:05:42",
+    "processor": "PIX",
+    "reference": "ORD-1049",
+    "customer_id": "CUST-2512"
+  },
+  {
+    "payment_id": "PAY-2050",
+    "amount": 26823.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-17T16:20:58",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1050",
+    "customer_id": "CUST-5291"
+  },
+  {
+    "payment_id": "PAY-2051",
+    "amount": 1417.22,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T07:39:15",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1051",
+    "customer_id": "CUST-2232"
+  },
+  {
+    "payment_id": "PAY-2052",
+    "amount": 78782.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-17T10:40:56",
+    "processor": "Boleto",
+    "reference": "ORD-1052",
+    "customer_id": "CUST-3426"
+  },
+  {
+    "payment_id": "PAY-2053",
+    "amount": 742.01,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T20:46:00",
+    "processor": "PIX",
+    "reference": "ORD-1053",
+    "customer_id": "CUST-6862"
+  },
+  {
+    "payment_id": "PAY-2054",
+    "amount": 223.53,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T22:47:58",
+    "processor": "TED",
+    "reference": "ORD-1054",
+    "customer_id": "CUST-3532"
+  },
+  {
+    "payment_id": "PAY-2055",
+    "amount": 341.75,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T22:29:57",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1055",
+    "customer_id": "CUST-7755"
+  },
+  {
+    "payment_id": "PAY-2056",
+    "amount": 169432.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-21T20:36:22",
+    "processor": "DebitCard",
+    "reference": "ORD-1056",
+    "customer_id": "CUST-5371"
+  },
+  {
+    "payment_id": "PAY-2057",
+    "amount": 194358.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-16T03:17:58",
+    "processor": "DOC",
+    "reference": "ORD-1057",
+    "customer_id": "CUST-4644"
+  },
+  {
+    "payment_id": "PAY-2058",
+    "amount": 143.12,
+    "currency": "USD",
+    "paid_at": "2024-01-21T01:57:18",
+    "processor": "DebitCard",
+    "reference": "ORD-1058",
+    "customer_id": "CUST-4652"
+  },
+  {
+    "payment_id": "PAY-2059",
+    "amount": 669.96,
+    "currency": "BRL",
+    "paid_at": "2024-01-23T16:00:08",
+    "processor": "BankTransfer",
+    "reference": "ORD-1059",
+    "customer_id": "CUST-6753"
+  },
+  {
+    "payment_id": "PAY-2060",
+    "amount": 1962.68,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T02:06:48",
+    "processor": "PIX",
+    "reference": "ORD-1060",
+    "customer_id": "CUST-2889"
+  },
+  {
+    "payment_id": "PAY-2061",
+    "amount": 1169.57,
+    "currency": "BRL",
+    "paid_at": "2024-01-22T05:15:25",
+    "processor": "PIX",
+    "reference": "ORD-1061",
+    "customer_id": "CUST-2776"
+  },
+  {
+    "payment_id": "PAY-2062",
+    "amount": 1577.13,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T04:25:06",
+    "processor": "OXXO",
+    "reference": "ORD-1062",
+    "customer_id": "CUST-2894"
+  },
+  {
+    "payment_id": "PAY-2063",
+    "amount": 131088.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T07:06:24",
+    "processor": "PIX",
+    "reference": "ORD-1063",
+    "customer_id": "CUST-9518"
+  },
+  {
+    "payment_id": "PAY-2064",
+    "amount": 1444.47,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T13:07:34",
+    "processor": "DebitCard",
+    "reference": "ORD-1064",
+    "customer_id": "CUST-6967"
+  },
+  {
+    "payment_id": "PAY-2065",
+    "amount": 368.7,
+    "currency": "USD",
+    "paid_at": "2024-01-19T17:29:30",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1065",
+    "customer_id": "CUST-5920"
+  },
+  {
+    "payment_id": "PAY-2066",
+    "amount": 166461.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T15:08:50",
+    "processor": "OXXO",
+    "reference": "ORD-1066",
+    "customer_id": "CUST-3085"
+  },
+  {
+    "payment_id": "PAY-2067",
+    "amount": 192677.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T14:20:41",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1067",
+    "customer_id": "CUST-5930"
+  },
+  {
+    "payment_id": "PAY-2068",
+    "amount": 155418.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-18T16:30:58",
+    "processor": "Boleto",
+    "reference": "ORD-1068",
+    "customer_id": "CUST-8618"
+  },
+  {
+    "payment_id": "PAY-2069",
+    "amount": 258031.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T21:49:58",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1069",
+    "customer_id": "CUST-2389"
+  },
+  {
+    "payment_id": "PAY-2070",
+    "amount": 311534.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-15T23:58:41",
+    "processor": "DebitCard",
+    "reference": "ORD-1070",
+    "customer_id": "CUST-6085"
+  },
+  {
+    "payment_id": "PAY-2071",
+    "amount": 68.36,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T17:30:32",
+    "processor": "DOC",
+    "reference": "ORD-1071",
+    "customer_id": "CUST-2193"
+  },
+  {
+    "payment_id": "PAY-2072",
+    "amount": 232.39,
+    "currency": "USD",
+    "paid_at": "2024-01-20T10:34:50",
+    "processor": "TED",
+    "reference": "ORD-1072",
+    "customer_id": "CUST-9099"
+  },
+  {
+    "payment_id": "PAY-2073",
+    "amount": 1381.49,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T14:21:36",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1073",
+    "customer_id": "CUST-7965"
+  },
+  {
+    "payment_id": "PAY-2074",
+    "amount": 349476.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T10:09:54",
+    "processor": "OXXO",
+    "reference": "ORD-1074",
+    "customer_id": "CUST-5082"
+  },
+  {
+    "payment_id": "PAY-2075",
+    "amount": 284.01,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T11:42:42",
+    "processor": "OXXO",
+    "reference": "ORD-1075",
+    "customer_id": "CUST-6198"
+  },
+  {
+    "payment_id": "PAY-2076",
+    "amount": 247.0,
+    "currency": "USD",
+    "paid_at": "2024-01-22T00:52:28",
+    "processor": "OXXO",
+    "reference": "ORD-1076",
+    "customer_id": "CUST-7991"
+  },
+  {
+    "payment_id": "PAY-2077",
+    "amount": 1796.47,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T02:33:45",
+    "processor": "DOC",
+    "reference": "ORD-1077",
+    "customer_id": "CUST-8373"
+  },
+  {
+    "payment_id": "PAY-2078",
+    "amount": 1282.57,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T23:06:49",
+    "processor": "OXXO",
+    "reference": "ORD-1078",
+    "customer_id": "CUST-8939"
+  },
+  {
+    "payment_id": "PAY-2079",
+    "amount": 173.42,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T23:20:53",
+    "processor": "BankTransfer",
+    "reference": "ORD-1079",
+    "customer_id": "CUST-6502"
+  },
+  {
+    "payment_id": "PAY-2080",
+    "amount": 293.98,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T23:01:33",
+    "processor": "CreditCard_Master",
+    "reference": "ORD-1080",
+    "customer_id": "CUST-4505"
+  },
+  {
+    "payment_id": "PAY-2081",
+    "amount": 1094.37,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T06:17:25",
+    "processor": "DebitCard",
+    "reference": "ORD-1081",
+    "customer_id": "CUST-7883"
+  },
+  {
+    "payment_id": "PAY-2082",
+    "amount": 473301.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-15T11:48:06",
+    "processor": "TED",
+    "reference": "ORD-1082",
+    "customer_id": "CUST-8814"
+  },
+  {
+    "payment_id": "PAY-2083",
+    "amount": 1511.88,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T10:29:43",
+    "processor": "TED",
+    "reference": "ORD-1083",
+    "customer_id": "CUST-9818"
+  },
+  {
+    "payment_id": "PAY-2084",
+    "amount": 1214.44,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T21:31:59",
+    "processor": "DebitCard",
+    "reference": "ORD-1084",
+    "customer_id": "CUST-5471"
+  },
+  {
+    "payment_id": "PAY-2085",
+    "amount": 685.54,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T05:32:15",
+    "processor": "TED",
+    "reference": "ORD-1085",
+    "customer_id": "CUST-3704"
+  },
+  {
+    "payment_id": "PAY-2086",
+    "amount": 392.39,
+    "currency": "USD",
+    "paid_at": "2024-01-19T02:31:34",
+    "processor": "TED",
+    "reference": "ORD-1086",
+    "customer_id": "CUST-1444"
+  },
+  {
+    "payment_id": "PAY-2087",
+    "amount": 1736.37,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T06:14:35",
+    "processor": "BankTransfer",
+    "reference": "ORD-1087",
+    "customer_id": "CUST-7211"
+  },
+  {
+    "payment_id": "PAY-2088",
+    "amount": 688.25,
+    "currency": "BRL",
+    "paid_at": "2024-01-22T23:53:18",
+    "processor": "BankTransfer",
+    "reference": "ORD-1088",
+    "customer_id": "CUST-7906"
+  },
+  {
+    "payment_id": "PAY-2089",
+    "amount": 58.38,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T09:49:44",
+    "processor": "Boleto",
+    "reference": "ORD-1089",
+    "customer_id": "CUST-4673"
+  },
+  {
+    "payment_id": "PAY-2090",
+    "amount": 327619.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T15:33:49",
+    "processor": "DebitCard",
+    "reference": "ORD-1090",
+    "customer_id": "CUST-4266"
+  },
+  {
+    "payment_id": "PAY-2091",
+    "amount": 123080.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-18T16:18:00",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1091",
+    "customer_id": "CUST-4571"
+  },
+  {
+    "payment_id": "PAY-2092",
+    "amount": 750.41,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T15:14:23",
+    "processor": "CreditCard_Visa",
+    "reference": "ORD-1092",
+    "customer_id": "CUST-3683"
+  },
+  {
+    "payment_id": "PAY-2093",
+    "amount": 70.84,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T16:12:13",
+    "processor": "TED",
+    "reference": "ORD-1093",
+    "customer_id": "CUST-7498"
+  },
+  {
+    "payment_id": "PAY-2094",
+    "amount": 1192.35,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T04:15:29",
+    "processor": "DebitCard",
+    "reference": "ORD-1094",
+    "customer_id": "CUST-2669"
+  },
+  {
+    "payment_id": "PAY-2095",
+    "amount": 1374.83,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T23:20:49",
+    "processor": "PIX",
+    "reference": "ORD-1095",
+    "customer_id": "CUST-6688"
+  },
+  {
+    "payment_id": "PAY-2096",
+    "amount": 39134.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-19T20:48:53",
+    "processor": "PIX",
+    "reference": "ORD-1096",
+    "customer_id": "CUST-7882"
+  },
+  {
+    "payment_id": "PAY-2097",
+    "amount": 1922.36,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T10:52:29",
+    "processor": "DOC",
+    "reference": "ORD-1097",
+    "customer_id": "CUST-3506"
+  },
+  {
+    "payment_id": "PAY-2098",
+    "amount": 482909.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-18T04:13:21",
+    "processor": "OXXO",
+    "reference": "ORD-1098",
+    "customer_id": "CUST-8921"
+  },
+  {
+    "payment_id": "PAY-2099",
+    "amount": 298275.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-17T14:29:09",
+    "processor": "DebitCard",
+    "reference": "ORD-1099",
+    "customer_id": "CUST-2419"
+  },
+  {
+    "payment_id": "PAY-2100",
+    "amount": 1505.48,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T21:09:08",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-6511"
+  },
+  {
+    "payment_id": "PAY-2101",
+    "amount": 440.37,
+    "currency": "BRL",
+    "paid_at": "2024-01-23T00:49:11",
+    "processor": "TED",
+    "reference": null,
+    "customer_id": "CUST-5581"
+  },
+  {
+    "payment_id": "PAY-2102",
+    "amount": 40.32,
+    "currency": "BRL",
+    "paid_at": "2024-01-23T10:57:48",
+    "processor": "BankTransfer",
+    "reference": null,
+    "customer_id": "CUST-4954"
+  },
+  {
+    "payment_id": "PAY-2103",
+    "amount": 346852.29,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T04:07:06",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-8342"
+  },
+  {
+    "payment_id": "PAY-2104",
+    "amount": 1389.79,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T12:50:57",
+    "processor": "TED",
+    "reference": null,
+    "customer_id": "CUST-8753"
+  },
+  {
+    "payment_id": "PAY-2105",
+    "amount": 222.21,
+    "currency": "USD",
+    "paid_at": "2024-01-18T12:28:20",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-5438"
+  },
+  {
+    "payment_id": "PAY-2106",
+    "amount": 161195.72,
+    "currency": "CLP",
+    "paid_at": "2024-01-22T00:10:55",
+    "processor": "Boleto",
+    "reference": null,
+    "customer_id": "CUST-4138"
+  },
+  {
+    "payment_id": "PAY-2107",
+    "amount": 488420.33,
+    "currency": "CLP",
+    "paid_at": "2024-01-19T22:10:20",
+    "processor": "TED",
+    "reference": null,
+    "customer_id": "CUST-2647"
+  },
+  {
+    "payment_id": "PAY-2108",
+    "amount": 618.04,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T11:49:05",
+    "processor": "Boleto",
+    "reference": null,
+    "customer_id": "CUST-5494"
+  },
+  {
+    "payment_id": "PAY-2109",
+    "amount": 1889.67,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T12:55:13",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-2680"
+  },
+  {
+    "payment_id": "PAY-2110",
+    "amount": 892.56,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T01:53:30",
+    "processor": "BankTransfer",
+    "reference": null,
+    "customer_id": "CUST-5136"
+  },
+  {
+    "payment_id": "PAY-2111",
+    "amount": 203349.66,
+    "currency": "CLP",
+    "paid_at": "2024-01-17T13:24:25",
+    "processor": "BankTransfer",
+    "reference": null,
+    "customer_id": "CUST-3485"
+  },
+  {
+    "payment_id": "PAY-2112",
+    "amount": 1988.23,
+    "currency": "BRL",
+    "paid_at": "2024-01-17T07:54:23",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-4697"
+  },
+  {
+    "payment_id": "PAY-2113",
+    "amount": 122.52,
+    "currency": "USD",
+    "paid_at": "2024-01-19T16:08:54",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-6003"
+  },
+  {
+    "payment_id": "PAY-2114",
+    "amount": 44.36,
+    "currency": "USD",
+    "paid_at": "2024-01-21T04:17:26",
+    "processor": "Boleto",
+    "reference": null,
+    "customer_id": "CUST-5335"
+  },
+  {
+    "payment_id": "PAY-2115",
+    "amount": 168.43,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T01:53:03",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-8699"
+  },
+  {
+    "payment_id": "PAY-2116",
+    "amount": 352979.28,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T09:39:22",
+    "processor": "Boleto",
+    "reference": null,
+    "customer_id": "CUST-5334"
+  },
+  {
+    "payment_id": "PAY-2117",
+    "amount": 467166.4,
+    "currency": "CLP",
+    "paid_at": "2024-01-20T19:06:50",
+    "processor": "Boleto",
+    "reference": null,
+    "customer_id": "CUST-3441"
+  },
+  {
+    "payment_id": "PAY-2118",
+    "amount": 348.16,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T13:34:29",
+    "processor": "TED",
+    "reference": null,
+    "customer_id": "CUST-8195"
+  },
+  {
+    "payment_id": "PAY-2119",
+    "amount": 471624.59,
+    "currency": "CLP",
+    "paid_at": "2024-01-18T23:54:33",
+    "processor": "DOC",
+    "reference": null,
+    "customer_id": "CUST-8172"
+  },
+  {
+    "payment_id": "PAY-2200",
+    "amount": 150.0,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T03:34:17",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2201",
+    "amount": 149.96,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T04:38:04",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2202",
+    "amount": 149.99,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T04:17:04",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2203",
+    "amount": 150.09,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T03:37:29",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2204",
+    "amount": 149.98,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T03:20:21",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2205",
+    "amount": 149.92,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T03:01:55",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2206",
+    "amount": 149.98,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T03:40:24",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2207",
+    "amount": 150.03,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T03:29:29",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2208",
+    "amount": 150.05,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T02:47:39",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2209",
+    "amount": 149.92,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T03:12:27",
+    "processor": "PIX",
+    "reference": null,
+    "customer_id": null
+  },
+  {
+    "payment_id": "PAY-2300",
+    "amount": 1549.64,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T09:18:17",
+    "processor": "PIX",
+    "reference": "UNKNOWN-9000",
+    "customer_id": "CUST-9889"
+  },
+  {
+    "payment_id": "PAY-2301",
+    "amount": 127.32,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T23:05:52",
+    "processor": "DOC",
+    "reference": "UNKNOWN-9001",
+    "customer_id": "CUST-8242"
+  },
+  {
+    "payment_id": "PAY-2302",
+    "amount": 105761.0,
+    "currency": "CLP",
+    "paid_at": "2024-01-19T04:16:08",
+    "processor": "BankTransfer",
+    "reference": "UNKNOWN-9002",
+    "customer_id": "CUST-8178"
+  },
+  {
+    "payment_id": "PAY-2303",
+    "amount": 196.46,
+    "currency": "USD",
+    "paid_at": "2024-01-15T12:51:00",
+    "processor": "DebitCard",
+    "reference": "UNKNOWN-9003",
+    "customer_id": "CUST-3594"
+  },
+  {
+    "payment_id": "PAY-2304",
+    "amount": 47.08,
+    "currency": "BRL",
+    "paid_at": "2024-01-18T04:32:32",
+    "processor": "DebitCard",
+    "reference": "UNKNOWN-9004",
+    "customer_id": "CUST-2858"
+  },
+  {
+    "payment_id": "PAY-2305",
+    "amount": 252.58,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T03:48:00",
+    "processor": "DOC",
+    "reference": "UNKNOWN-9005",
+    "customer_id": "CUST-5781"
+  },
+  {
+    "payment_id": "PAY-2306",
+    "amount": 561.38,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T04:14:01",
+    "processor": "DOC",
+    "reference": "UNKNOWN-9006",
+    "customer_id": "CUST-4993"
+  },
+  {
+    "payment_id": "PAY-2307",
+    "amount": 306.39,
+    "currency": "BRL",
+    "paid_at": "2024-01-16T16:01:21",
+    "processor": "OXXO",
+    "reference": "UNKNOWN-9007",
+    "customer_id": "CUST-3236"
+  },
+  {
+    "payment_id": "PAY-2308",
+    "amount": 114.12,
+    "currency": "USD",
+    "paid_at": "2024-01-20T20:43:15",
+    "processor": "TED",
+    "reference": "UNKNOWN-9008",
+    "customer_id": "CUST-6568"
+  },
+  {
+    "payment_id": "PAY-2309",
+    "amount": 205.56,
+    "currency": "USD",
+    "paid_at": "2024-01-21T01:51:08",
+    "processor": "BankTransfer",
+    "reference": "UNKNOWN-9009",
+    "customer_id": "CUST-5891"
+  },
+  {
+    "payment_id": "PAY-2400",
+    "amount": 663.49,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T07:12:25",
+    "processor": "PIX",
+    "reference": "ORD-1400",
+    "customer_id": "CUST-9742"
+  },
+  {
+    "payment_id": "PAY-2401",
+    "amount": 348.83,
+    "currency": "BRL",
+    "paid_at": "2024-01-20T15:34:56",
+    "processor": "PIX",
+    "reference": "ORD-1401",
+    "customer_id": "CUST-9864"
+  },
+  {
+    "payment_id": "PAY-2402",
+    "amount": 114.36,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T18:44:28",
+    "processor": "PIX",
+    "reference": "ORD-1402",
+    "customer_id": "CUST-4727"
+  },
+  {
+    "payment_id": "PAY-2403",
+    "amount": 459.32,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T18:29:06",
+    "processor": "PIX",
+    "reference": "ORD-1403",
+    "customer_id": "CUST-2646"
+  },
+  {
+    "payment_id": "PAY-2404",
+    "amount": 705.21,
+    "currency": "BRL",
+    "paid_at": "2024-01-15T15:44:14",
+    "processor": "PIX",
+    "reference": "ORD-1404",
+    "customer_id": "CUST-1919"
+  },
+  {
+    "payment_id": "PAY-2405",
+    "amount": 403.52,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T01:14:34",
+    "processor": "PIX",
+    "reference": "ORD-1405",
+    "customer_id": "CUST-3950"
+  },
+  {
+    "payment_id": "PAY-2406",
+    "amount": 124.4,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T16:07:42",
+    "processor": "PIX",
+    "reference": "ORD-1406",
+    "customer_id": "CUST-4945"
+  },
+  {
+    "payment_id": "PAY-2407",
+    "amount": 600.27,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T19:10:39",
+    "processor": "PIX",
+    "reference": "ORD-1407",
+    "customer_id": "CUST-8529"
+  },
+  {
+    "payment_id": "PAY-2408",
+    "amount": 58.72,
+    "currency": "BRL",
+    "paid_at": "2024-01-21T15:24:35",
+    "processor": "PIX",
+    "reference": "ORD-1408",
+    "customer_id": "CUST-9955"
+  },
+  {
+    "payment_id": "PAY-2409",
+    "amount": 466.77,
+    "currency": "BRL",
+    "paid_at": "2024-01-19T10:44:07",
+    "processor": "PIX",
+    "reference": "ORD-1409",
+    "customer_id": "CUST-7951"
+  }
+]
